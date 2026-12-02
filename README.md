@@ -23,6 +23,9 @@
 go version
 ```
 
+<img width="1025" height="148" alt="image" src="https://github.com/user-attachments/assets/a7d638dc-1e58-4924-9748-c05d384ea140" />
+
+
 Має бути щось на кшталт:
 
 ```text
@@ -50,16 +53,6 @@ go mod download
 cd "C:\Users\chris\pr4_go"
 go run .
 ```
-
-Після запуску в консолі буде щось таке:
-
-```text
-=== Мережевий реєстр пристроїв (Device Registry API) ===
-[СЕРВЕР] Ініціалізація сховища даних (sync.RWMutex: active)
-[СЕРВЕР] Маршрути Chi змонтовано на префіксі /api/v1/devices
-[СЕРВЕР] HTTP-сервер запущено на порту :8080...
-```
-
 Сервер працює, поки його не зупинити через `Ctrl + C`.
 
 ## Які є ендпоінти
