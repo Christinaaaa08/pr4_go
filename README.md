@@ -41,6 +41,9 @@ go version go1.27.4 windows/amd64
 go mod download
 ```
 
+<img width="1083" height="296" alt="image" src="https://github.com/user-attachments/assets/75c515b4-f5a8-4f07-9622-f73b9e2d361c" />
+
+
 
 - `main.go` — запускає сервер і підключає маршрути.
 - `domain/device.go` — описує, як виглядає пристрій.
